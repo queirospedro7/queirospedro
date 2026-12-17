@@ -1,0 +1,99 @@
+.themeSwitch {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 36px;
+}
+.themeSwitch svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.55;
+  transition: rotate 0.62s cubic-bezier(0.2, 0.8, 0.25, 1);
+}
+.themeSwitch path {
+  fill: currentColor;
+}
+.themeSwitch:hover svg {
+  rotate: 35deg;
+}
+.themeSwitch[aria-pressed='true'] svg {
+  rotate: 180deg;
+}
+.themeSwitch[aria-pressed='true']:hover svg {
+  rotate: 215deg;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --accent: #70adff;
+  --ink: #f2f4fa;
+  --night: #000000;
+  --bar: var(--night);
+}
+[data-theme='dark'] body {
+  background: var(--night);
+  color: var(--ink);
+}
+[data-theme='dark'] #environment {
+  background: var(--night);
+}
+[data-theme='dark'] body:not(.sub) #environment:before {
+  display: none;
+}
+[data-theme='dark'] :is(.brand img, .missing img, .footerBio img) {
+  filter: none;
+}
+[data-theme='dark'] .bracket:not(:hover) {
+  background: #f4f4f8;
+  color: #111319;
+}
+[data-theme='dark'] :is(.explore span + span, label, .credits) {
+  border-color: #ffffff40;
+}
+[data-theme='dark'] #indice {
+  background: var(--night);
+  color: var(--ink);
+  border-color: #ffffff20;
+}
+[data-theme='dark']
+  :is(.footerBio small, .footerSection h2, .credits, form small) {
+  color: #bbc2d0;
+}
+[data-theme='dark'] .footerSection :is(button, a):hover {
+  color: var(--accent);
+}
+[data-theme='dark'] .wordmark {
+  fill: #e9edf6;
+}
+[data-theme='dark'] .skip {
+  background: var(--night);
+}
+[data-theme='dark'] label:has(:user-invalid) span {
+  color: #ff997e;
+}
+
+[data-theme='dark'] .ring {
+  border-color: var(--accent);
+}
+@media (max-width: 500px) {
+  body:not(.sub) header nav {
+    gap: 2.2vw;
+  }
+  .themeSwitch {
+    width: 24px;
+  }
+  .themeSwitch svg {
+    width: 18px;
+  }
+}
+@media (max-width: 395px) {
+  body:not(.sub) header nav {
+    gap: 1.95vw;
+  }
+}
+@media (max-width: 355px) {
+  body:not(.sub) header nav a[href='#processo'] {
+    display: none;
+  }
+}

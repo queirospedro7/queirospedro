@@ -1,0 +1,272 @@
+body.letterPage {
+  background:
+    radial-gradient(ellipse at 22% 43%, #dde9ff, transparent 46%), #f7f8fb;
+  overflow-x: clip;
+}
+[data-theme='dark'] body.letterPage {
+  background: var(--night);
+}
+.letterPage main {
+  padding: max(106px, 14svh) 8vw 6svh;
+}
+.contactGrid {
+  width: 100%;
+  margin: auto;
+  max-width: 1800px;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  align-items: center;
+  gap: 8vw;
+}
+
+.letterIntro {
+  position: relative;
+}
+.flight {
+  display: block;
+  width: 100%;
+  margin-top: 2.6em;
+  overflow: visible;
+  color: var(--accent);
+  pointer-events: none;
+}
+.airmail,
+.courier {
+  filter: drop-shadow(0 21px 16px #0025a32b);
+}
+.route {
+  opacity: 0.68;
+}
+.flightStage {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 20;
+  color: var(--accent);
+  overflow: hidden;
+}
+.letterIntro h1 {
+  font-size: min(7vw, 12svh);
+  font-weight: 550;
+  letter-spacing: -0.08em;
+  line-height: 1.18;
+}
+.letterIntro p {
+  max-width: 23em;
+  text-wrap: balance;
+  font-size: clamp(16px, 1.3vw, 26px);
+  margin-top: 1em;
+  line-height: 1.52;
+}
+form {
+  position: relative;
+}
+fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+legend {
+  font-size: clamp(24px, 2.4vw, 47px);
+  letter-spacing: -0.055em;
+  font-weight: 580;
+  padding: 0;
+}
+.topics {
+  display: flex;
+  gap: 0.45vw;
+  flex-wrap: wrap;
+  margin: 2.6svh 0 1.25svh;
+}
+.topics label {
+  position: relative;
+  cursor: pointer;
+}
+.topics input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  margin: 0;
+}
+.topics span {
+  display: block;
+  border: 1px solid #83899b66;
+  border-radius: 4em;
+  padding: 0.74em 1.22em;
+  font-size: clamp(14px, 1.1vw, 22px);
+  transition:
+    background 0.28s,
+    color 0.28s,
+    border 0.28s;
+}
+.topics label:hover span,
+.topics input:focus-visible + span {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.topics input:checked + span {
+  background: #125fea;
+  color: white;
+  border-color: transparent;
+}
+.field {
+  display: block;
+  position: relative;
+  border-bottom: 1px solid #82869070;
+  padding-top: 26px;
+  margin-top: 3svh;
+}
+.field span {
+  position: absolute;
+  inset: 0 0 auto;
+  font-size: 14px;
+  color: var(--accent);
+  transition:
+    translate 0.3s,
+    font-size 0.3s,
+    color 0.3s;
+  pointer-events: none;
+}
+.field:has(:placeholder-shown):not(:focus-within) span {
+  translate: 0 20px;
+  font-size: clamp(19px, 1.55vw, 31px);
+  color: inherit;
+  letter-spacing: -0.035em;
+}
+.field:after {
+  content: '';
+  position: absolute;
+  inset: auto 0 -1px;
+  background: var(--accent);
+  height: 2px;
+  scale: 0 1;
+  transform-origin: left;
+  transition: scale 0.45s;
+}
+.field:focus-within:after {
+  scale: 1;
+}
+.field :is(input, textarea) {
+  font-size: clamp(18px, 1.35vw, 25px);
+  display: block;
+  width: 100%;
+  resize: none;
+  padding: 0 0 14px;
+  outline: none;
+}
+.field:has(:user-invalid) span {
+  color: #b73312;
+}
+.field span:after {
+  content: attr(data-count);
+  float: right;
+  font-size: 12px;
+}
+.sendLine {
+  margin-top: 4svh;
+  display: flex;
+  gap: 2vw;
+  align-items: center;
+}
+.sendLine button {
+  flex: none;
+  padding: 1em 1.6em;
+  gap: 1.6em;
+  font-size: clamp(15px, 1.12vw, 23px);
+}
+.sendLine small {
+  font-size: clamp(12px, 0.93vw, 16px);
+  color: #545862;
+  line-height: 1.5;
+  max-width: 21em;
+}
+form p {
+  position: absolute;
+  top: calc(100% + 13px);
+  color: var(--accent);
+}
+form button:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+@media (max-width: 1010px) {
+  .letterPage main {
+    padding-inline: 5vw;
+  }
+  .contactGrid {
+    gap: 4vw;
+  }
+  .topics span {
+    padding: 0.75em 1em;
+  }
+  .sendLine {
+    flex-direction: column;
+    align-items: start;
+    gap: 12px;
+  }
+  .sendLine small {
+    max-width: 32em;
+  }
+}
+@media (max-width: 830px), (max-aspect-ratio: 4/5) {
+  .letterPage header {
+    position: absolute;
+  }
+  .letterPage main {
+    padding: 96px 6vw 85px;
+    align-items: start;
+  }
+  .contactGrid {
+    grid-template-columns: 1fr;
+    gap: 5svh;
+  }
+  .flight {
+    position: absolute;
+    width: 49%;
+    right: -2vw;
+    top: 8%;
+    margin: 0;
+  }
+  .route {
+    display: none;
+  }
+  .letterIntro h1 {
+    font-size: 11.5vw;
+  }
+  .letterIntro p {
+    width: 65%;
+    font-size: clamp(14px, 3.8vw, 22px);
+    margin-top: 8px;
+  }
+  .topics {
+    gap: 6px;
+  }
+  .topics span {
+    font-size: clamp(12px, 3.4vw, 17px);
+    padding: 0.8em 0.83em;
+  }
+  legend {
+    font-size: clamp(21px, 5.5vw, 32px);
+  }
+  .field {
+    margin-top: 2svh;
+  }
+  .field textarea {
+    height: 94px;
+  }
+  .sendLine button {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  form * {
+    transition: none !important;
+  }
+}

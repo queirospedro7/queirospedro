@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#efefed" />
+    <meta name="robots" content="noindex" />
+    <title>404 — Página não encontrada · Pedro Queirós</title>
+    <link rel="icon" href="/q.svg" />
+    <script src="/theme.js"></script>
+  </head>
+  <body class="sub errorPage">
+    <header>
+      <a class="brand" href="/" aria-label="Início / Home"
+        ><img alt="" src="/q.svg"
+      /></a>
+      <nav>
+        <a href="/#projetos" data-en="Projects ↗">Projetos ↗</a>
+        <button
+          class="themeSwitch"
+          aria-label="Modo escuro / Dark mode"
+          aria-pressed="false"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 3a9 9 0 0 0 0 18Z" />
+          </svg>
+        </button>
+        <div class="language">
+          <button lang="pt" aria-pressed="true">PT</button
+          ><button lang="en" aria-pressed="false">EN</button>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="missing">
+        <div class="errorCode" aria-hidden="true">
+          <span class="four">4</span
+          ><span class="zero">0</span
+          ><span class="four">4</span>
+        </div>
+        <h1>
+          <span class="errorNumber">404 — </span
+          ><span data-en="Page not found">Página não encontrada</span>
+        </h1>
+        <p
+          data-en="The link may have changed or the page may have been removed."
+        >
+          O endereço pode ter mudado ou a página pode ter sido removida.
+        </p>
+        <a class="bracket" href="/"
+          ><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12H3m8-8-8 8 8 8" /></svg
+          ><span data-en="Back home">Voltar ao início</span></a
+        >
+      </section>
+    </main>
+    <script type="module" src="/shared/error.js"></script>
+  </body>
+</html>

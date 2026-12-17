@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#efefed" />
+    <title>Pedro Queirós — Design e desenvolvimento criativo</title>
+    <link rel="icon" href="/q.svg" />
+    <link rel="stylesheet" href="/shared/style.css" />
+    <script src="/theme.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#projetos" data-en="Skip to work"
+      >Saltar para projetos</a
+    >
+    <div id="environment"><canvas aria-hidden="true"></canvas></div>
+    <header>
+      <a class="brand" href="#inicio" aria-label="Início / Home"
+        ><img alt="" src="/q.svg"
+      /></a>
+      <nav aria-label="Menu">
+        <a href="#sobre" data-en="About">Sobre</a
+        ><a href="#projetos" data-en="Work">Projetos</a
+        ><a href="#processo" data-en="Services">Serviços</a
+        ><a href="#redes" data-en="Social">Redes</a
+        ><a class="bracket" href="/contacto" data-en="Contact">Contacto</a>
+        <button
+          class="themeSwitch"
+          aria-label="Modo escuro / Dark mode"
+          aria-pressed="false"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 3a9 9 0 0 0 0 18Z" />
+          </svg>
+        </button>
+        <div class="language">
+          <button lang="pt" aria-pressed="true">PT</button
+          ><button lang="en" aria-pressed="false">EN</button>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section id="inicio">
+        <div class="opening">
+          <div class="identity">
+            <h1 aria-label="Pedro Queirós">Queirós</h1>
+          </div>
+          <a class="explore" href="#sobre"
+            ><span data-en="Explore">Explorar</span
+            ><span aria-hidden="true">↓</span></a
+          >
+        </div>
+        <div id="statement">
+          <p data-en="Give shape">Dá forma</p>
+          <p data-en="to your ideas.">às tuas ideias.</p>
+        </div>
+        <a class="studioLink" href="#processo" data-en="What I do ↘"
+          >O que faço ↘</a
+        >
+      </section>
+      <section id="sobre" aria-labelledby="aboutTitle">
+        <div class="bioPage">
+          <div class="bioHead"><span data-en="About me">Sobre mim</span></div>
+          <div class="bioLayout">
+            <div class="bioName">
+              <h2 id="aboutTitle" aria-label="Pedro Queirós">
+                <span><span>Pedro</span></span>
+                <span><span>Queirós</span></span>
+              </h2>
+              <p data-en="Designer and developer">Designer e programador</p>
+            </div>
+            <div class="bioStory">
+              <p
+                data-en="I design websites and build Windows apps. I like working on both sides of the screen, from the layout of a page to the code behind it."
+              >
+                Desenho sites e desenvolvo aplicações para Windows. Gosto de
+                tratar das duas partes, desde a composição de uma página até ao
+                código que a faz funcionar.
+              </p>
+              <p
+                data-en="I built my own browser because I wanted more room for the sites I visit. With my task list, I had the opposite problem. I wanted to keep completed tasks in sight so I could see what I’d done that day."
+              >
+                Fiz o meu próprio navegador porque queria mais espaço para os
+                sites que visito. Com a minha lista de tarefas aconteceu o
+                contrário. Queria manter à vista o que já tinha feito, para
+                poder olhar para o dia inteiro.
+              </p>
+              <p
+                data-en="I spend a lot of time using what I build. That’s when I notice the button I keep missing or the transition I’d rather skip."
+              >
+                Passo bastante tempo a usar o que faço. É aí que reparo naquele
+                botão em que falho sempre ou numa animação que, à terceira vez,
+                já me apetece saltar.
+              </p>
+              <div class="bioLinks">
+                <a
+                  href="https://github.com/queirospedro07"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub <span aria-hidden="true">↗</span></a
+                >
+                <a href="/contacto"
+                  ><span data-en="Contact me">Escrever-me</span>
+                  <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="workPrelude" aria-hidden="true"></div>
+      <section id="projetos" aria-label="Projetos / Work">
+        <div class="workIndex">
+          <h2 data-en="Projects">Projetos</h2>
+          <div class="tabs"></div>
+        </div>
+        <div class="cases"></div>
+      </section>
+
+      <section id="processo" aria-label="Serviços / Services">
+        <div class="studio">
+          <div class="steps">
+            <h2 data-en="What I do">O que faço</h2>
+            <div class="chapters">
+              <div>
+                <h3 data-en="Websites">Sites</h3>
+                <p
+                  data-en="I plan the navigation and organise each page, then build the site and test its typography, menus and forms across screen sizes."
+                >
+                  Desenho a navegação e organizo o conteúdo de cada página.
+                  Depois, programo o site e testo a leitura, os menus e os
+                  formulários em ecrãs de vários tamanhos.
+                </p>
+                <a href="/contacto?assunto=site" data-en="Get in touch ↗"
+                  >Falar sobre sites ↗</a
+                >
+              </div>
+              <div>
+                <h3 data-en="Apps">Aplicações</h3>
+                <p
+                  data-en="I build Windows apps. I start with the most frequent tasks and design the screens, shortcuts and feedback for each action."
+                >
+                  Crio aplicações para Windows. Começo pelas tarefas mais
+                  frequentes e desenho os ecrãs, os atalhos e a forma como cada
+                  ação é confirmada.
+                </p>
+                <a href="/contacto?assunto=app" data-en="Get in touch ↗"
+                  >Falar sobre aplicações ↗</a
+                >
+              </div>
+              <div>
+                <h3 data-en="Motion">Movimento</h3>
+                <p
+                  data-en="I animate 2D and 3D elements for the web, tuning how transitions feel and how objects respond to the mouse, touch and scrolling."
+                >
+                  Animo elementos em 2D e 3D para a web. Trabalho o ritmo das
+                  transições e a resposta dos objetos ao rato, ao toque e ao
+                  scroll.
+                </p>
+                <a href="/contacto?assunto=motion" data-en="Get in touch ↗"
+                  >Falar sobre movimento ↗</a
+                >
+              </div>
+            </div>
+            <div class="markers">
+              <button data-en="Websites">Sites</button
+              ><button data-en="Apps">Aplicações</button
+              ><button data-en="Motion">Movimento</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="redes" aria-labelledby="networksHeading">
+        <div class="socialStage">
+          <h2 id="networksHeading" data-en="Elsewhere">Nas redes</h2>
+          <div class="socialTrack">
+            <div>
+              <a
+                href="https://github.com/queirospedro07"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><strong>GitHub</strong><i aria-hidden="true">↗</i
+                ><span>@queirospedro07</span></a
+              >
+            </div>
+            <div>
+              <a
+                href="https://www.linkedin.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><strong>LinkedIn</strong><i aria-hidden="true">↗</i
+                ><span data-en="Open LinkedIn homepage"
+                  >Abrir página inicial do LinkedIn</span
+                ></a
+              >
+            </div>
+            <div>
+              <a
+                href="https://www.instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><strong>Instagram</strong><i aria-hidden="true">↗</i
+                ><span data-en="Open Instagram homepage"
+                  >Abrir página inicial do Instagram</span
+                ></a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <footer id="indice">
+        <canvas class="lightTrail" aria-hidden="true"></canvas>
+        <div class="footerInner">
+          <div class="footerGrid">
+            <div class="footerBio">
+              <a href="#inicio"
+                ><img alt="" src="/q.svg" width="60" height="60" /><span
+                  >Pedro Queirós<small data-en="Designer and developer"
+                    >Designer e programador</small
+                  ></span
+                ></a
+              >
+            </div>
+            <div class="footerSection">
+              <h2 data-en="Work">Projetos</h2>
+              <div class="folioRows"></div>
+            </div>
+            <div class="footerSection">
+              <h2 data-en="Services">Serviços</h2>
+              <div class="processLinks">
+                <button data-en="Websites">Sites</button
+                ><button data-en="Apps">Aplicações</button
+                ><button data-en="Motion">Movimento</button>
+              </div>
+            </div>
+            <div class="footerSection">
+              <h2 data-en="Profile">Perfil</h2>
+              <a href="#sobre" data-en="About me">Sobre mim</a
+              ><a href="#redes" data-en="Social">Redes sociais</a>
+              <a
+                href="https://github.com/queirospedro07"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub <span aria-hidden="true">↗</span></a
+              >
+            </div>
+          </div>
+          <div class="credits">
+            <span>© 2026 Pedro Queirós</span
+            ><a href="#inicio"
+              ><span data-en="Back to top">Voltar ao início</span
+              ><i aria-hidden="true"
+                ><svg viewBox="0 0 24 24">
+                  <path d="M12 21V3m-8 8 8-8 8 8" /></svg></i
+            ></a>
+          </div>
+        </div>
+        <div class="wordmark">
+          <svg aria-hidden="true" viewBox="0 -88 336 100"></svg>
+        </div>
+      </footer>
+    </main>
+    <dialog data-lenis-prevent aria-label="Projetos / Work">
+      <button id="close" aria-label="Fechar / Close">×</button>
+      <div id="view"></div>
+    </dialog>
+    <script type="module" src="/home/main.js"></script>
+  </body>
+</html>

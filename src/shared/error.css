@@ -1,0 +1,99 @@
+.errorPage main {
+  padding: max(86px, 12svh) 4vw 6svh;
+  overflow: hidden;
+}
+.errorPage header {
+  position: absolute;
+}
+.missing {
+  text-align: center;
+}
+.errorCode {
+  font-size: min(40vw, 52svh);
+  height: 0.94em;
+  line-height: 0.96;
+  font-weight: 770;
+  letter-spacing: -0.08em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1100px;
+}
+.four {
+  display: block;
+  letter-spacing: -0.045em;
+  transform-origin: center;
+}
+.zero {
+  color: #1264ef;
+  letter-spacing: -0.045em;
+}
+.errorNumber {
+  position: absolute;
+  overflow: hidden;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+}
+.missing h1 {
+  font-size: clamp(30px, min(4.75vw, 7.6svh), 98px);
+  line-height: 1.12;
+  letter-spacing: -0.065em;
+  font-weight: 570;
+  margin: 4svh auto 0;
+}
+.missing p {
+  margin: 1em auto 2em;
+  line-height: 1.55;
+  max-width: 34em;
+  font-size: clamp(15px, 1.21vw, 24px);
+  text-wrap: balance;
+  opacity: 0.73;
+}
+.missing a {
+  margin: auto;
+  gap: 14px;
+}
+.missing a svg {
+  width: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  transition: translate 0.3s;
+}
+.missing a:hover svg {
+  translate: -4px 0;
+}
+@media (max-width: 600px) {
+  .errorCode {
+    font-size: 43vw;
+  }
+  .missing h1 {
+    font-size: 8.1vw;
+    margin-top: 6svh;
+  }
+  .missing p {
+    max-width: 22em;
+  }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  .errorCode {
+    font-size: 40svh;
+  }
+  .errorPage main {
+    padding-block: 58px 12px;
+  }
+  .missing h1 {
+    margin-top: 1svh;
+    font-size: 7svh;
+  }
+  .missing p {
+    margin: 0.5em auto 1em;
+    font-size: 13px;
+    max-width: 44em;
+  }
+  .missing a {
+    padding: 9px 18px;
+    font-size: 14px;
+  }
+}

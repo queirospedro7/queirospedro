@@ -1,0 +1,26 @@
+dialog {
+  background: #101024;
+  color: inherit;
+  border: 0;
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  padding: 0;
+}
+dialog::backdrop {
+  background: #14141899;
+}
+#close {
+  position: fixed;
+  top: 4svh;
+  right: var(--edge);
+  z-index: 3;
+  font-size: 30px;
+  background: #fff;
+  color: #16161a;
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  line-height: 1;
+}
